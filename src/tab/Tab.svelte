@@ -109,6 +109,9 @@
         border-bottom: 1px solid var(--color-focus);
         background-color: var(--color-bg);
     }
+    main {
+        overflow-x: hidden;
+    }
 
     .one {
         position: relative;
