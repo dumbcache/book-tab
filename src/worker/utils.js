@@ -76,7 +76,7 @@ export const login = async () => {
                 return;
             }
             const url = new URL(redirectURL);
-            const token = url.hash.split("&")[0].split("=")[1];
+            const token = url.hash.split("&")[1].split("=")[1];
             const { email } = await getUserInfo(token);
             checks(token, email);
             console.log("session logged in");
